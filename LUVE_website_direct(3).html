@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUVÉ — New Generation</title>
+  <style>@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;1,600&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:#111;color:#f5f1ee}
+a{text-decoration:none;color:inherit}
+.announcement{text-align:center;background:#e8a8bd;color:#171214;padding:9px;font-size:11px;letter-spacing:2px;font-weight:700}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid #2b2829;position:sticky;top:0;background:rgba(17,17,17,.92);backdrop-filter:blur(12px);z-index:10}
+.logo{font-size:25px;font-weight:700;letter-spacing:2px}.logo span{color:#e8a8bd;margin-left:4px}
+nav{display:flex;gap:34px;font-size:13px;text-transform:uppercase;letter-spacing:1.5px}
+nav a:hover{color:#e8a8bd}
+.bag{background:none;border:0;color:white;font-size:25px;cursor:pointer}
+.hero{min-height:calc(100vh - 111px);display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:70px 8%;gap:40px}
+.eyebrow{font-size:11px;letter-spacing:3px;color:#e8a8bd;font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(65px,9vw,130px);line-height:.82;letter-spacing:-6px}
+em{font-family:'Playfair Display',serif;font-weight:500}
+.intro{margin:30px 0;color:#bcb5b2;line-height:1.7}
+.button,.product button{display:inline-block;background:#f5f1ee;color:#151313;padding:15px 23px;border:0;font-size:11px;letter-spacing:2px;font-weight:700;cursor:pointer}
+.hero-shirt{display:flex;justify-content:center}
+.shirt{width:min(380px,70vw);height:500px;background:#181818;border-radius:35px 35px 15px 15px;position:relative;box-shadow:0 35px 80px #000;overflow:hidden}
+.shirt:before,.shirt:after{content:"";position:absolute;top:40px;width:125px;height:390px;background:#181818;z-index:-1}
+.shirt:before{left:-95px;transform:rotate(13deg);border-radius:30px}.shirt:after{right:-95px;transform:rotate(-13deg);border-radius:30px}
+.shirt-neck{position:absolute;width:100px;height:45px;border:10px solid #111;border-radius:50%;top:-13px;left:calc(50% - 50px)}
+.print{position:absolute;top:190px;width:100%;text-align:center;font-size:55px;color:#e8a8bd;font-family:'Playfair Display',serif;font-style:italic;letter-spacing:-2px}
+.print small{display:block;font:10px 'DM Sans';letter-spacing:3px;color:#d8a2b6;margin-top:13px}.star{font-size:18px;margin-top:-10px}
+.sleeve-star{position:absolute;color:#e8a8bd;font-size:18px;bottom:70px}.left{left:35px}.right{right:35px}
+.section{padding:110px 8%}.section-heading{text-align:center;margin-bottom:55px}.section-heading h2,.about h2,.newsletter h2{font-size:clamp(38px,6vw,75px);letter-spacing:-3px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.product-image{height:430px;display:flex;align-items:center;justify-content:center;position:relative}
+.product-image.black{background:#181818}.product-image.brown{background:#5a4036}.product-image.lavender{background:#a69abf}
+.product-image span{font-family:'Playfair Display';font-style:italic;font-size:48px;color:#e8a8bd}.product-image small{position:absolute;top:30px;right:30px;color:#e8a8bd;font-size:25px}
+.product h3{font-size:14px;margin:17px 0 7px}.product p{color:#aaa;font-size:13px;margin-bottom:14px}.product button{background:transparent;border:1px solid #555;color:#eee;width:100%}
+.about{background:#e8a8bd;color:#181516;padding:100px 12%;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}.about .eyebrow{color:#181516}.about p{font-size:20px;line-height:1.7}
+.look-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:15px}.look{height:480px;padding:30px;font-size:30px;font-weight:700;display:flex;flex-direction:column;justify-content:flex-end}.look small{font-size:11px;letter-spacing:3px}.look1{background:#242124}.look2{background:#d8b6c2;color:#171414}.look3{background:#4b3e56}
+.newsletter{text-align:center;padding:110px 20px;border-top:1px solid #292626}.newsletter p:not(.eyebrow){color:#aaa;margin:18px 0 28px}.fake-form{display:flex;max-width:470px;margin:auto}.fake-form input{flex:1;background:#1d1b1b;border:1px solid #444;padding:15px;color:white}.fake-form button{background:#e8a8bd;border:0;padding:0 24px;font-weight:700;cursor:pointer}
+footer{border-top:1px solid #2b2829;padding:35px 6%;display:flex;justify-content:space-between;align-items:center;color:#888;font-size:11px;letter-spacing:1px}
+#toast{position:fixed;bottom:25px;right:25px;background:#e8a8bd;color:#171414;padding:14px 20px;font-weight:700;transform:translateY(100px);transition:.3s;z-index:20}#toast.show{transform:translateY(0)}
+@media(max-width:750px){nav{display:none}.hero{grid-template-columns:1fr;text-align:center}.hero-shirt{margin-top:30px}.products,.look-grid,.about{grid-template-columns:1fr}.about{padding:75px 8%}.look{height:350px}footer{flex-direction:column;gap:15px}}
+</style>
+</head>
+<body>
+  <div class="announcement">LUVÉ — NEW DROP COMING SOON ✦</div>
+
+  <header>
+    <a class="logo" href="#home">LUVÉ<span>✦</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#lookbook">Lookbook</a>
+    </nav>
+    <button class="bag" onclick="showMessage()">♡</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">COLLECTION 01 · COMING SOON</p>
+        <h1>LOVE<br><em>YOURSELF.</em></h1>
+        <p class="intro">Cute energy. Streetwear attitude.<br>Made for your generation.</p>
+        <a class="button" href="#shop">DISCOVER LUVÉ</a>
+      </div>
+      <div class="hero-shirt">
+        <div class="shirt">
+          <div class="shirt-neck"></div>
+          <div class="print">LUVÉ<div class="star">✦</div><small>EST. 2026</small></div>
+          <div class="sleeve-star left">✦</div>
+          <div class="sleeve-star right">✦</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">THE FIRST DROP</p>
+        <h2>COLLECTION 01</h2>
+      </div>
+      <div class="products">
+        <article class="product">
+          <div class="product-image black">
+            <span>LUVÉ</span><small>✦</small>
+          </div>
+          <h3>LUVÉ Longsleeve — Black</h3>
+          <p>€24,99</p>
+          <button onclick="showMessage()">COMING SOON</button>
+        </article>
+        <article class="product">
+          <div class="product-image brown">
+            <span>LUVÉ</span><small>✦</small>
+          </div>
+          <h3>LUVÉ Longsleeve — Cocoa</h3>
+          <p>€24,99</p>
+          <button onclick="showMessage()">COMING SOON</button>
+        </article>
+        <article class="product">
+          <div class="product-image lavender">
+            <span>LUVÉ</span><small>✦</small>
+          </div>
+          <h3>LUVÉ Longsleeve — Lavender</h3>
+          <p>€24,99</p>
+          <button onclick="showMessage()">COMING SOON</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div>
+        <p class="eyebrow">ABOUT LUVÉ</p>
+        <h2>BE YOUR<br><em>OWN VIBE.</em></h2>
+      </div>
+      <p>LUVÉ is a young streetwear concept built around confidence, self-expression and cute details. Collection 01 is only the beginning.</p>
+    </section>
+
+    <section id="lookbook" class="section lookbook">
+      <div class="section-heading">
+        <p class="eyebrow">LUVÉ WORLD</p>
+        <h2>LOOKBOOK</h2>
+      </div>
+      <div class="look-grid">
+        <div class="look look1">LUVÉ<br><small>01</small></div>
+        <div class="look look2">LOVE<br>YOURSELF</div>
+        <div class="look look3">NEW<br>ENERGY</div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <p class="eyebrow">STAY CLOSE</p>
+      <h2>THE DROP IS COMING.</h2>
+      <p>Deze website is nog privé. De shop is nog niet geopend.</p>
+      <div class="fake-form">
+        <input type="email" placeholder="Jouw e-mail">
+        <button onclick="showMessage()">JOIN</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">LUVÉ<span>✦</span></div>
+    <p>© 2026 LUVÉ. PRIVATE PREVIEW.</p>
+  </footer>
+
+  <div id="toast">LUVÉ is nog niet geopend ♡</div>
+  <script>function showMessage(){
+  const toast=document.getElementById('toast');
+  toast.classList.add('show');
+  setTimeout(()=>toast.classList.remove('show'),2500);
+}
+</script>
+</body>
+</html>
